@@ -82,7 +82,7 @@
       meta: Sean Grogan, Michel Gamache, Robert Pellerin. Conference paper, ProLog 2019, Metz, France
 
     - title: The use of unmanned aerial vehicles and drones in search and rescue operations — a survey
-      url: /files/Grogan2018-PROLOG.pdf
+      url: /files/articles/Grogan2018-PROLOG.pdf
       meta: Sean Grogan, Michel Gamache, Robert Pellerin. Conference paper, ProLog 2018, Hull, UK
 
     - title: An adaptive neighborhood search algorithm for optimizing stochastic mining complexes
@@ -91,6 +91,10 @@
 
 - section: Other contributions
   items:
+    - title: Conference Presentations
+      meta: A selection of Presentations I have presented.
+      url: \files\conference_presentations
+
     - title: "Who Gives? Who Gets? Who Wins? Who Cares? Campaign Finance in Local Races"
       meta: Holly Ann Garnett. University of Toronto Press, 2024
       url: http://doi.org/10.3138/9781487567385
