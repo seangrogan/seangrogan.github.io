@@ -34,3 +34,5 @@ defaults:
       image:
         path: /assets/sean.jpg
         alt: Photo of Sean
+webmaster_verifications:
+  google: YFuh2zAKCT21H__F8DQLvKOz3LpbGw5gPk3UJsQYZqk
